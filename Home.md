@@ -1,6 +1,6 @@
 Welcome to the WebGL remake of the popular Roblox game [Bee Swarm Simulator](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator)! In this game, you collect pollen from flowers and make honey. But you don't do it alone; you are the leader of your own personal swarm of bees!
 
-# Notes
+## Notes
 
 Not all features are accurate to the original.
 
@@ -8,11 +8,11 @@ Many changes include dialogue, quests, gear stats, loot drops, certain calculati
 
 The game is up to date with Beesmas 2022 (Robo Bear and Digital Bee).
 
-# Credits
+## Credits
 
 Updated version by Rafan<br>Original remake made by Dat and his team<br>BSS, all concepts, and most audio are made by Onett
 
-# Keybinds
+## Keybinds
 
 - WASD to move
 - Arrow keys to pan camera
