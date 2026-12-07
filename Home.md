@@ -10,7 +10,7 @@ The game is up to date with Beesmas 2022 (Robo Bear and Digital Bee).
 
 ## Credits
 
-Updated version by Rafan<br>Original remake made by Dat and his team<br>BSS, all concepts, and most audio are made by Onett
+Updated version by Rafan (me)<br>Original remake made by Dat and his team<br>BSS, all concepts, and most audio are made by Onett
 
 ## Keybinds
 
