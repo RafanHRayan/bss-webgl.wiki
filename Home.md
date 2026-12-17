@@ -17,7 +17,6 @@ Updated version by Rafan (me)<br>Original remake made by Dat and his team<br>BSS
 - WASD to move
 - Arrow keys to pan camera
 - 'e' to interact
-- 'r' to place sprinkler
 - 'q' to open quest menu tab
 - 'i' to open inventory menu tab
 - 'b' to open bee menu tab
